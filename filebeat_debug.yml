@@ -1,0 +1,12 @@
+filebeat.inputs:
+- type: log
+  enabled: true
+  paths:
+    - /home/limbrey/email-replay-harness/logs/*.log
+
+# output.console:
+#   pretty: true
+
+output.elasticsearch:
+  hosts: ["https://google-sandbox-f744ac.es.europe-west1.gcp.elastic.cloud:443"]
+  api_key: "OGZPbXlwb0JIY0luWXFJYUx4QUM6THVubWkyWmVJdXowejItaGRJek8zQQ=="
